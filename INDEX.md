@@ -12,6 +12,7 @@ This file is generated automatically from GitHub Releases. Issues are sorted by 
 
 | Issue date | PDF | EPUB | Release |
 | --- | --- | --- | --- |
+| 2027-01-04 | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20270104/20270104-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20270104/20270104-The-New-Yorker-Magazine.epub) | [View](https://github.com/SeasonQun/emagzines/releases/tag/ny-20270104) |
 | 2026-12-28 | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20261228/20261228-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20261228/20261228-The-New-Yorker-Magazine.epub) | [View](https://github.com/SeasonQun/emagzines/releases/tag/ny-20261228) |
 | 2026-12-21 | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20261221/20261221-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20261221/20261221-The-New-Yorker-Magazine.epub) | [View](https://github.com/SeasonQun/emagzines/releases/tag/ny-20261221) |
 | 2026-12-14 | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20261214/20261214-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/SeasonQun/emagzines/releases/download/ny-20261214/20261214-The-New-Yorker-Magazine.epub) | [View](https://github.com/SeasonQun/emagzines/releases/tag/ny-20261214) |
@@ -37,4 +38,4 @@ This file is generated automatically from GitHub Releases. Issues are sorted by 
 | 2026-10-12 | [Download](https://github.com/SeasonQun/emagzines/releases/download/tm-20261012/20261012-TIME-Magazine.pdf) | [Download](https://github.com/SeasonQun/emagzines/releases/download/tm-20261012/20261012-TIME-Magazine.epub) | [View](https://github.com/SeasonQun/emagzines/releases/tag/tm-20261012) |
 | 2026-09-28 | [Download](https://github.com/SeasonQun/emagzines/releases/download/tm-20260928/20260928-TIME-Magazine.pdf) | [Download](https://github.com/SeasonQun/emagzines/releases/download/tm-20260928/20260928-TIME-Magazine.epub) | [View](https://github.com/SeasonQun/emagzines/releases/tag/tm-20260928) |
 
-_Total issues: 19._
+_Total issues: 20._
